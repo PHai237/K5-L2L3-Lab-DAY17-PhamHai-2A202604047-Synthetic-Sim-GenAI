@@ -143,8 +143,10 @@ Box có chiều rộng hoặc chiều cao dưới 20 px trên ảnh gốc đư�
 | Lớp | Số box trong XML |
 |---|---:|
 | person | 157 |
-| car | 110 |
-| bus | 24 |
-| Tổng | 291 |
+| car | 103 |
+| bus | 23 |
+| Tổng | 283 |
+
+Sau lần chỉnh sửa nhãn mới nhất, XML có 35 box được đánh dấu occluded và 12 box được đánh dấu truncated. Hai thuộc tính có thể cùng xuất hiện trên một box nên không cộng hai số này để tính tổng vật thể.
 
 XML chứa đủ 25 ảnh và đã được kiểm tra tên file, kích thước, lớp và tọa độ bằng parser của repo. Kiểm tra định dạng không thay thế việc rà chất lượng nhãn trên ảnh. Những ca khó gồm người và xe ở xa trong mưa hoặc sương, người bị che khuất, người lái xe máy và phản chiếu trên kính hoặc nắp capo.
